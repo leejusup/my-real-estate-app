@@ -8,7 +8,7 @@ from adjustText import adjust_text
 # ==========================================
 # [설정] 한글 폰트 및 페이지 세팅
 # ==========================================
-plt.rcParams['font.family'] = 'Malgun Gothic'
+plt.rcParams['font.family'] = 'NanumGothic'
 plt.rcParams['axes.unicode_minus'] = False
 
 # 스마트폰 화면에 맞게 웹페이지 기본 설정
