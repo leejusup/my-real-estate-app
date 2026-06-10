@@ -2,13 +2,16 @@ import streamlit as st
 import sqlite3
 import pandas as pd
 import matplotlib.pyplot as plt
+import matplotlib.font_manager as fm
 import re
 from adjustText import adjust_text
 
 # ==========================================
 # [설정] 한글 폰트 및 페이지 세팅
 # ==========================================
-plt.rcParams['font.family'] = 'NanumGothic'
+font_path = '/usr/share/fonts/truetype/nanum/NanumGothic.ttf'
+font_name = fm.FontProperties(fname=font_path).get_name()
+plt.rcParams['font.family'] = font_name
 plt.rcParams['axes.unicode_minus'] = False
 
 # 스마트폰 화면에 맞게 웹페이지 기본 설정
