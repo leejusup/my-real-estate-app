@@ -3,6 +3,7 @@ import sqlite3
 import pandas as pd
 import matplotlib.pyplot as plt
 import re
+import koreanize_matplotlib
 from adjustText import adjust_text
 
 # ==========================================
